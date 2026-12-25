@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/avhaymart/burger#readme",
   "dependencies": {
-    "body-parser": "^1.18.3",
+    "body-parser": "^2.0.0",
     "express": "^4.16.3",
     "express-handlebars": "^3.0.0",
     "mysql": "^2.16.0",
